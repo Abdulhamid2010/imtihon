@@ -1,0 +1,17 @@
+.container{
+    background-color: black;
+    text-align: center;
+}
+table,
+thead,
+th,
+tbody,
+td{
+   border:5px solid yellow;
+   border-collapse: collapse;
+   width: 1500px
+}
+.surname{
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+}
